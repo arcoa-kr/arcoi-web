@@ -1,5 +1,5 @@
 const STORE_LINKS = {
-  toss: 'https://tossminiapp.com/d/arcoi/launch?referrer=appsintoss.common_module_share',
+  toss: 'https://tossminiapp.com/s/3lZdMmOx',
 }
 
 export default function StoreButtons() {
@@ -19,7 +19,7 @@ export default function StoreButtons() {
       >
         <img
           src="/Toss.png"
-          alt="토스에서 열기"
+          alt="앱인토스 미니앱 - 아르코이"
           className="h-10"
         />
       </a>
